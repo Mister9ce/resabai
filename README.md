@@ -8,7 +8,7 @@
 
 This project is an official submission for the **Google Research MedGemma Impact Challenge** (Targeting the Main Track and The Edge AI Prize).
 
-**[Watch the 3-Minute Demo Video Here]** *(here)*
+**[Watch the 3-Minute Demo Video Here]** *([here](https://www.youtube.com/shorts/Xe0-K-QBLks))*
 
 ---
 
